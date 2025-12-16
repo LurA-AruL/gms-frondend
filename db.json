@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "full_name": "Test User",
+      "email": "test@example.com",
+      "password": "password123",
+      "phone": "9876501234",
+      "gender": "male",
+      "address": "1 Test St, Testville",
+      "plan": "Basic Plan"
+    }
+  ],
+  "members": []
+}

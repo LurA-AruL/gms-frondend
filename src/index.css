@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple global styles */
+body {
+  @apply bg-gray-50 text-gray-800;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+
+:root {
+  --color-primary: #f56c0a; /* orange-500 */
+  --color-primary-600: #ea580c; /* orange-600 */
+  --color-secondary: var(--color-primary);
+  --color-secondary-600: var(--color-primary-600);
+  --bg-surface: #ffffff;
+  --text-on-surface: #0f172a; /* gray-900 */
+}
+
+/* App theme (applied by MainLayout only) */
+:root {
+  --app-bg: #ffffffdf; /* gray-100 */
+  --card-bg: #ffffff;
+  --accent: #f97316; /* orange-500 */
+  --accent-600: #ea580c;
+  --accent-contrast: #ffffff;
+  --muted-text: #6b7280; /* gray-500 */
+  --page-padding: 1rem; /* base padding for pages */
+  --base-font-size: 16px;
+}
+
+.app-theme {
+  background-color: var(--app-bg);
+  color: var(--text-on-surface);
+  font-size: var(--base-font-size);
+}
+
+.app-theme .card-bg {
+  background-color: var(--card-bg);
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.text-muted {
+  color: var(--muted-text);
+}
+
+/* Utility to apply consistent page padding inside MainLayout */
+.page-padding {
+  padding: var(--page-padding);
+}
+
+/* Utility helpers (used via arbitrary Tailwind classes) */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+.bg-primary-600 {
+  background-color: var(--color-primary-600);
+}
+.text-primary {
+  color: var(--color-primary);
+}
+.text-primary-600 {
+  color: var(--color-primary-600);
+}
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+.text-secondary {
+  color: var(--color-secondary);
+}
+.border-primary {
+  border-color: var(--color-primary);
+}
+.bg-primary-50 {
+  background-color: #fff7ed;
+}
+.text-secondary-600 {
+  color: var(--color-secondary-600);
+}
